@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DOCUVEX_HOST=0.0.0.0
+      - DOCUVEX_PORT=8000
+      - DOCUVEX_ALLOW_REMOTE=true
+    volumes:
+      - uploads:/app/uploads
+      - outputs:/app/outputs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  uploads:
+  outputs:

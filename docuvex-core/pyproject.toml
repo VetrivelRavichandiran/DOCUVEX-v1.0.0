@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "docuvex-core"
+dynamic = ["version"]
+description = "High-fidelity document-to-Markdown conversion engine for DOCUVEX"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "DOCUVEX Team" },
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "requests>=2.31",
+  "certifi>=2024.2.2",
+  "markdownify>=0.13",
+  "magika>=0.6.1,<2",
+  "charset-normalizer>=3.3",
+  "defusedxml>=0.7",
+]
+
+[project.optional-dependencies]
+all = [
+  "python-pptx>=0.6.23",
+  "mammoth>=1.8",
+  "pandas>=2.1",
+  "openpyxl>=3.1",
+  "xlrd>=2.0",
+  "lxml>=5.0",
+  "pdfminer.six>=2024.7",
+  "pdfplumber>=0.11",
+  "olefile>=0.47",
+  "pydub>=0.25",
+  "SpeechRecognition>=3.10",
+  "youtube-transcript-api>=1.0",
+]
+pptx = ["python-pptx>=0.6.23"]
+docx = ["mammoth>=1.8", "lxml>=5.0"]
+xlsx = ["pandas>=2.1", "openpyxl>=3.1"]
+xls = ["pandas>=2.1", "xlrd>=2.0"]
+pdf = ["pdfminer.six>=2024.7", "pdfplumber>=0.11"]
+outlook = ["olefile>=0.47"]
+audio = ["pydub>=0.25", "SpeechRecognition>=3.10"]
+youtube = ["youtube-transcript-api>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/docuvex/docuvex"
+Documentation = "https://docs.docuvex.app"
+Repository = "https://github.com/docuvex/docuvex"
+Issues = "https://github.com/docuvex/docuvex/issues"
+
+[tool.hatch.version]
+path = "src/docuvex_core/__about__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/docuvex_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  * {
+    @apply border-ink-200;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-500/40 focus:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-sm hover:bg-brand-700 active:bg-brand-800;
+  }
+
+  .btn-secondary {
+    @apply btn bg-white text-ink-700 border border-ink-300 shadow-sm hover:bg-ink-50 hover:border-ink-400;
+  }
+
+  .btn-ghost {
+    @apply btn text-ink-600 hover:bg-ink-100 hover:text-ink-900;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-ink-200 shadow-soft;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-ink-300 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder-ink-400 transition-colors focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .badge-success {
+    @apply badge bg-emerald-50 text-emerald-700;
+  }
+
+  .badge-error {
+    @apply badge bg-rose-50 text-rose-700;
+  }
+
+  .badge-info {
+    @apply badge bg-brand-50 text-brand-700;
+  }
+
+  .badge-warn {
+    @apply badge bg-amber-50 text-amber-700;
+  }
+
+  .surface {
+    @apply bg-white/80 backdrop-blur-sm;
+  }
+}
+
+/* Markdown rendering */
+.markdown-body {
+  @apply text-ink-800 leading-relaxed;
+}
+.markdown-body h1 { @apply text-2xl font-bold mt-6 mb-3 text-ink-900; }
+.markdown-body h2 { @apply text-xl font-semibold mt-5 mb-2.5 text-ink-900; }
+.markdown-body h3 { @apply text-lg font-semibold mt-4 mb-2 text-ink-900; }
+.markdown-body p { @apply my-2.5; }
+.markdown-body ul { @apply list-disc pl-5 my-2.5; }
+.markdown-body ol { @apply list-decimal pl-5 my-2.5; }
+.markdown-body li { @apply my-1; }
+.markdown-body a { @apply text-brand-600 underline decoration-brand-300 underline-offset-2 hover:decoration-brand-500; }
+.markdown-body code {
+  @apply bg-ink-100 text-ink-800 rounded px-1.5 py-0.5 text-sm font-mono;
+}
+.markdown-body pre {
+  @apply bg-ink-900 text-ink-100 rounded-lg p-4 my-3 overflow-x-auto;
+}
+.markdown-body pre code {
+  @apply bg-transparent text-ink-100 p-0;
+}
+.markdown-body blockquote {
+  @apply border-l-4 border-brand-300 pl-4 italic text-ink-600 my-3;
+}
+.markdown-body table {
+  @apply w-full border-collapse my-3 text-sm;
+}
+.markdown-body th {
+  @apply bg-ink-100 text-ink-700 font-semibold text-left px-3 py-2 border border-ink-200;
+}
+.markdown-body td {
+  @apply px-3 py-2 border border-ink-200;
+}
+.markdown-body hr {
+  @apply my-5 border-ink-200;
+}
+.markdown-body strong { @apply font-semibold text-ink-900; }

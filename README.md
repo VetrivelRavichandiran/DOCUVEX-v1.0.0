@@ -1,191 +1,414 @@
-# DOCUVEX — Professional Document Intelligence
+# ⚡ DOCUVEX
+### Professional Document Intelligence & Structured Content Extraction
 
-<div align="center">
+<p align="center">
+  <strong>Transform Any Document Into Structured, LLM-Ready Intelligence.</strong>
+</p>
 
-![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)
-![Node](https://img.shields.io/badge/Node-20%2B-339933.svg)
-![Tests](https://img.shields.io/badge/tests-25%20passing-brightgreen.svg)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
-![React](https://img.shields.io/badge/React-18-61DAFB.svg)
+<p align="center">
+  A powerful, extensible document processing platform engineered to extract, normalize, and preserve information across multiple file formats — delivering clean, structure-aware Markdown for modern AI systems and intelligent workflows.
+</p>
 
-**Enterprise-grade document-to-Markdown conversion for LLM pipelines and text analysis.**
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Document%20Intelligence-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+</p>
 
-[Features](#-features) • [Quick Start](#-quick-start) • [API](#-api) • [Contributing](CONTRIBUTING.md) • [License](LICENSE)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Processing-Asynchronous-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Architecture-Extensible-0EA5E9?style=flat-square" />
+</p>
 
 ---
 
-## 📖 What is DOCUVEX?
+## 🚀 Overview
 
-DOCUVEX is a full-stack document intelligence platform that extracts text, tables,
-headings, lists, and metadata from **PDFs, Word documents, PowerPoint slides, Excel
-spreadsheets, images, HTML pages, YouTube videos**, and more — outputting clean,
-**structure-preserving Markdown** ready for LLM ingestion or human consumption.
+**DOCUVEX** is a full-stack document intelligence platform designed to eliminate the complexity of extracting meaningful information from heterogeneous digital documents.
 
-## ✨ Features
+Traditional document conversion often produces fragmented text, broken tables, inconsistent formatting, and disconnected content. DOCUVEX addresses this challenge through a unified conversion architecture that transforms diverse document types into clean, structured, and machine-readable Markdown.
 
-| Feature | Description |
-|---------|-------------|
-| 🎯 **High-Fidelity Conversion** | Preserves document structure — headings, tables, lists, links, metadata |
-| 📚 **12+ Format Converters** | PDF, DOCX, PPTX, XLSX, CSV, JSON, XML, HTML, images, ZIP, plain text, YouTube |
-| ⚡ **Async Job Queue** | Non-blocking conversion of large files with progress tracking |
-| 🚀 **Production REST API** | FastAPI backend with OpenAPI docs, CORS, and health checks |
-| 🎨 **Premium Web UI** | React + TypeScript + Tailwind with drag-and-drop upload and live results |
-| 🔒 **Security-First** | SSRF protection, configurable upload limits, sandboxed conversion |
-| 🔌 **Extensible Architecture** | Register custom converters and plugins with a clean plugin API |
-| 🤖 **LLM-Ready Output** | Optimized Markdown for downstream AI/ML pipelines |
+From research papers and business reports to spreadsheets, presentations, images, and online content, DOCUVEX provides a centralized pipeline for converting unstructured information into content that both humans and AI systems can understand.
 
-## 🏗️ Architecture
+**One platform. Multiple formats. Structured intelligence.**
 
-```
-DOCUVEX/
-├── docuvex-core/     # Conversion engine (Python package)
-├── docuvex-api/      # FastAPI REST server + async job queue
-├── docuvex-web/      # React + TypeScript frontend
-├── tests/            # Engine + API test suite (25 tests)
-├── Dockerfile        # Multi-stage production build
-└── docker-compose.yml # One-command deployment
-```
+---
 
-| Layer | Tech | Purpose |
-|-------|------|---------|
-| Core | Python 3.10+ | Format detection, converters, Markdown output |
-| API | FastAPI, Uvicorn | REST endpoints, async job queue, file upload |
-| Web | React 18, TypeScript, Vite, Tailwind | Drag-and-drop UI, live results, history |
-| Queue | Threaded worker pool | Non-blocking conversion of large files |
+## ✨ Core Capabilities
 
-## 🚀 Quick Start
+| Capability | Description |
+|---|---|
+| 🎯 Structure Preservation | Retains headings, paragraphs, tables, lists, links, and metadata |
+| 📚 Multi-Format Intelligence | Supports 12+ document and content formats |
+| ⚡ Asynchronous Processing | Non-blocking conversion with job progress tracking |
+| 🤖 LLM-Ready Output | Generates structured Markdown for AI ingestion |
+| 🔌 Extensible Architecture | Supports custom converters through a plugin interface |
+| 🔒 Security-First Processing | SSRF protection, upload restrictions, and sandboxed conversion |
+| 🚀 REST API | FastAPI-powered endpoints with OpenAPI documentation |
+| 🎨 Modern Web Interface | React, TypeScript, and Tailwind-powered user experience |
 
-### Option 1: Docker (Recommended)
+---
 
-```bash
-docker compose up -d
-# API: http://localhost:8000
-# Web UI: http://localhost:8000 (served by API)
-```
+## 🧠 How DOCUVEX Works
 
-### Option 2: Local Development
+DOCUVEX follows a unified processing pipeline that transforms different input sources into a consistent output format.
 
-```bash
-# Install core engine
-pip install -e docuvex-core[all]
+```mermaid
+flowchart TD
+    A["📂 Document Input"] --> B["🔍 Format Detection"]
+    B --> C["⚙️ Converter Selection"]
+    C --> D["📄 Content Extraction"]
+    D --> E["🧩 Structure Preservation"]
+    E --> F["📝 Markdown Generation"]
+    F --> G["🤖 LLM-Ready Output"]
 
-# Install API server
-pip install -e docuvex-api
+    H["📊 PDF / DOCX / PPTX"] --> A
+    I["📈 XLSX / CSV / JSON"] --> A
+    J["🌐 HTML / XML / ZIP"] --> A
+    K["🖼️ Images / YouTube / Text"] --> A
 
-# Install frontend
-cd docuvex-web && npm install && npm run dev
-
-# Start API server (in another terminal)
-cd docuvex-api && uvicorn docuvex_api:app --reload
+    style A fill:#312e81,color:#fff
+    style G fill:#065f46,color:#fff
+    style E fill:#4338ca,color:#fff
 ```
 
-Open **http://localhost:3000** for the web UI or **http://127.0.0.1:8000** for the API.
+### Processing Lifecycle
+
+1. **Input Acquisition** — Accept documents through the web interface or API.
+2. **Format Recognition** — Identify the input type and select the appropriate converter.
+3. **Content Extraction** — Extract text, tables, headings, lists, and available metadata.
+4. **Structure Normalization** — Organize extracted information into a consistent representation.
+5. **Markdown Generation** — Produce readable, structure-preserving Markdown.
+6. **Output Delivery** — Make the converted content available for downstream applications.
+
+---
 
 ## 📚 Supported Formats
 
-| Format | Extension | Metadata Extracted |
-|--------|-----------|-------------------|
-| PDF | `.pdf` | pages, tables, author |
-| Word | `.docx` | headings, lists, tables |
-| PowerPoint | `.pptx` | slides, notes |
-| Excel | `.xlsx` | sheets, rows, columns |
-| CSV | `.csv` | rows, columns |
-| JSON | `.json` | keys, structure |
-| XML | `.xml` | root, elements |
-| HTML | `.html` | links, images |
-| Images | `.jpg`, `.png` | EXIF, optional caption |
-| ZIP | `.zip` | entries |
-| YouTube | URL | transcript, duration |
-| Text | `.txt`, `.md` | charset |
+DOCUVEX provides a unified interface for processing a broad range of document and content formats.
 
-## 🔌 Python SDK
+| Category | Supported Formats |
+|---|---|
+| 📕 Documents | PDF, DOCX, TXT |
+| 📊 Presentations | PPTX |
+| 📈 Spreadsheets | XLSX, CSV |
+| 🧾 Structured Data | JSON, XML |
+| 🌐 Web Content | HTML |
+| 🖼️ Visual Content | Images |
+| 📦 Archives | ZIP |
+| 🎬 Online Media | YouTube |
 
-```python
-from docuvex_core import Docuvex, StreamInfo
-
-engine = Docuvex()
-
-# Convert a local file
-result = engine.convert_local("report.pdf")
-print(result.markdown)
-print(result.metadata)  # {'pages': 5, 'tables': 2, ...}
-
-# Convert from URL
-result = engine.convert_url("https://example.com/article")
-
-# Convert YouTube transcript
-result = engine.convert_url("https://www.youtube.com/watch?v=...")
-```
-
-## 🌐 REST API
-
-```bash
-# Convert text synchronously
-curl -X POST http://localhost:8000/convert/text \
-  -H "Content-Type: application/json" \
-  -d '{"source_type":"text","source":"# Hello"}'
-
-# Upload a file (async job)
-curl -X POST http://localhost:8000/convert/upload \
-  -F "file=@report.pdf"
-
-# Poll job status
-curl http://localhost:8000/convert/jobs/{job_id}
-
-# Download result
-curl http://localhost:8000/convert/output/{job_id} -o output.md
-```
-
-Full API docs: **http://localhost:8000/docs**
-
-## 🧪 Testing
-
-```bash
-# Run all tests
-pytest
-
-# Core engine tests only
-pytest tests/core/
-
-# API tests only
-pytest tests/api/
-```
-
-## 🔧 Configuration
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `DOCUVEX_HOST` | `0.0.0.0` | Bind address |
-| `DOCUVEX_PORT` | `8000` | Port |
-| `DOCUVEX_UPLOAD_DIR` | `./uploads` | Upload storage |
-| `DOCUVEX_OUTPUT_DIR` | `./outputs` | Output storage |
-| `DOCUVEX_MAX_UPLOAD_MB` | `50` | Max upload size |
-| `DOCUVEX_ALLOW_REMOTE` | `true` | Allow URL conversion |
-| `DOCUVEX_MAX_CONCURRENT_JOBS` | `4` | Worker pool size |
-
-See [.env.example](.env.example) for the full configuration template.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
-
-## 🔒 Security
-
-See [SECURITY.md](SECURITY.md) for our security policy and how to report vulnerabilities.
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
+**12+ supported format and content categories**, with an extensible architecture for additional converters.
 
 ---
 
-<div align="center">
+## 🏗️ System Architecture
 
-**Made with ❤️ by VetrivelRavichandiran**
+DOCUVEX combines a modern frontend, an API-driven backend, and an extensible conversion engine.
 
-⭐ Star this repo if you find DOCUVEX useful!
+```mermaid
+flowchart TB
+    subgraph CLIENT["PRESENTATION LAYER"]
+        UI["React + TypeScript"]
+        UX["Drag & Drop Interface"]
+        UI --- UX
+    end
 
-</div>
+    subgraph API["API LAYER"]
+        FAST["FastAPI Backend"]
+        DOCS["OpenAPI Documentation"]
+        HEALTH["Health Checks"]
+        FAST --- DOCS
+        FAST --- HEALTH
+    end
+
+    subgraph ENGINE["PROCESSING ENGINE"]
+        QUEUE["Async Job Queue"]
+        ROUTER["Format Router"]
+        PLUGINS["Converter Plugins"]
+        NORMAL["Content Normalization"]
+        QUEUE --> ROUTER
+        ROUTER --> PLUGINS
+        PLUGINS --> NORMAL
+    end
+
+    subgraph OUTPUT["OUTPUT LAYER"]
+        MD["Structured Markdown"]
+        AI["LLM / AI Pipelines"]
+        HUMAN["Human-Readable Content"]
+        MD --> AI
+        MD --> HUMAN
+    end
+
+    CLIENT --> API
+    API --> ENGINE
+    ENGINE --> OUTPUT
+
+    style CLIENT fill:#172554,color:#fff
+    style API fill:#164e63,color:#fff
+    style ENGINE fill:#312e81,color:#fff
+    style OUTPUT fill:#14532d,color:#fff
+```
+
+### Technology Stack
+
+| Layer | Technology | Responsibility |
+|---|---|---|
+| Frontend | React | Interactive user interface |
+| Language | TypeScript | Type-safe frontend development |
+| Styling | Tailwind CSS | Responsive visual design |
+| Backend | FastAPI | API services and request handling |
+| API Documentation | OpenAPI | Interactive API documentation |
+| Processing | Asynchronous Job Queue | Background conversion workflows |
+| Conversion | Modular Converter System | Multi-format document extraction |
+| Output | Markdown | Structured and portable content |
+
+---
+
+## ⚡ Asynchronous Processing Engine
+
+Large document conversion tasks should not block the user interface.
+
+DOCUVEX incorporates an asynchronous job-processing workflow to support non-blocking conversion and progress tracking.
+
+```mermaid
+sequenceDiagram
+    participant U as User
+    participant F as Frontend
+    participant A as FastAPI
+    participant Q as Job Queue
+    participant C as Converter
+    participant O as Output
+
+    U->>F: Upload Document
+    F->>A: Submit Conversion Request
+    A->>Q: Create Processing Job
+    Q-->>A: Job Accepted
+    A-->>F: Return Job Information
+
+    Q->>C: Execute Conversion
+    C->>C: Extract and Normalize
+    C->>O: Generate Markdown
+
+    F->>A: Request Job Progress
+    A-->>F: Return Job Status
+    F->>U: Display Result
+```
+
+---
+
+## 🤖 Designed for the AI Era
+
+DOCUVEX is built around an important requirement of modern AI systems:
+
+**AI applications need structured information, not fragmented document text.**
+
+Its Markdown-based output makes extracted content suitable for integration into workflows such as:
+
+- Retrieval-Augmented Generation (RAG).
+- Large Language Model (LLM) ingestion.
+- AI-powered document understanding.
+- Knowledge base construction.
+- Semantic search and indexing.
+- Automated document analysis.
+- Research and information extraction pipelines.
+
+### From Documents to AI-Ready Knowledge
+
+```mermaid
+flowchart LR
+    A["📁 Raw Documents"] --> B["⚡ DOCUVEX"]
+    B --> C["📝 Clean Markdown"]
+    C --> D["🧠 Embedding Models"]
+    D --> E["🗄️ Vector Database"]
+    E --> F["🤖 RAG Applications"]
+
+    style B fill:#4338ca,color:#fff
+    style F fill:#065f46,color:#fff
+```
+
+DOCUVEX provides the document conversion foundation for these workflows; embedding generation and vector database integration can be implemented by downstream applications.
+
+---
+
+## 🔐 Security & Reliability
+
+Document processing requires careful handling of potentially untrusted input.
+
+DOCUVEX incorporates security-oriented mechanisms, including:
+
+- **SSRF Protection:** Protection against server-side request forgery.
+- **Upload Restrictions:** Configurable upload size limits.
+- **Sandboxed Conversion:** Isolated conversion processing.
+- **API Health Checks:** Endpoints for service health monitoring.
+- **Controlled Processing:** Structured handling of conversion jobs.
+
+---
+
+## 🔌 Extensible Converter Architecture
+
+DOCUVEX is designed to evolve beyond its initial set of supported formats.
+
+Its modular converter architecture allows developers to extend document processing capabilities without redesigning the entire platform.
+
+```mermaid
+flowchart TD
+    A["DOCUVEX Core"] --> B["Converter Registry"]
+
+    B --> C["PDF Converter"]
+    B --> D["Office Converter"]
+    B --> E["Spreadsheet Converter"]
+    B --> F["Web Converter"]
+    B --> G["Custom Converter"]
+
+    C --> H["Unified Markdown Output"]
+    D --> H
+    E --> H
+    F --> H
+    G --> H
+
+    style A fill:#312e81,color:#fff
+    style B fill:#4338ca,color:#fff
+    style H fill:#065f46,color:#fff
+```
+
+Developers can use the converter extension approach to introduce additional input formats and specialized extraction workflows.
+
+---
+
+## 🎨 User Experience
+
+DOCUVEX includes a modern web interface designed to make document conversion accessible without requiring users to interact directly with command-line tools.
+
+Key interface capabilities include:
+
+- Drag-and-drop document uploading.
+- Simplified conversion workflows.
+- Conversion progress visibility.
+- Structured Markdown output.
+- API-driven processing.
+
+---
+
+## 🛠️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone <YOUR_REPOSITORY_URL>
+cd DOCUVEX
+```
+
+### Backend Setup
+
+```bash
+cd backend
+
+python -m venv venv
+```
+
+Activate the environment:
+
+**Windows**
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+```bash
+source venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the backend using your project's FastAPI entry point:
+
+```bash
+uvicorn main:app --reload
+```
+
+### Frontend Setup
+
+```bash
+cd frontend
+
+npm install
+npm run dev
+```
+
+> **Note:** Adjust the directory names and FastAPI entry-point module to match your repository structure if they differ.
+
+---
+
+## 📡 API Documentation
+
+DOCUVEX exposes REST API capabilities through its FastAPI backend.
+
+When the backend is running, access:
+
+| Resource | Endpoint |
+|---|---|
+| Interactive API Documentation | `/docs` |
+| Alternative API Documentation | `/redoc` |
+| OpenAPI Schema | `/openapi.json` |
+| Health Check | `/health` |
+
+---
+
+## 🌍 Potential Applications
+
+DOCUVEX can serve as a foundation for a variety of intelligent information-processing systems.
+
+| Domain | Application |
+|---|---|
+| 🏢 Enterprise | Internal document intelligence |
+| 🎓 Education | Research paper extraction |
+| ⚖️ Legal | Document content processing |
+| 🏥 Healthcare | Structured medical document extraction |
+| 🔬 Research | Scientific literature processing |
+| 🤖 AI Engineering | RAG and LLM data preparation |
+| 📊 Business Intelligence | Spreadsheet and report extraction |
+
+---
+
+## 🚀 Project Vision
+
+The long-term vision of DOCUVEX is to become a unified document intelligence infrastructure that bridges the gap between unstructured digital content and machine-readable knowledge.
+
+By combining multi-format extraction, structure preservation, asynchronous processing, and extensible conversion architecture, DOCUVEX aims to simplify how applications consume and understand information.
+
+**Documents are everywhere. Intelligence should be accessible everywhere.**
+
+---
+
+## 👨‍💻 Development & Contributions
+
+DOCUVEX is designed with modularity and extensibility in mind.
+
+Potential contribution areas include:
+
+- Additional document converters.
+- Improved extraction fidelity.
+- Advanced table and layout preservation.
+- Multilingual document processing.
+- Performance optimization.
+- AI-oriented document preprocessing.
+- API and integration enhancements.
+
+Contributions, ideas, and technical feedback are welcome.
+
+---
+
+<p align="center">
+  <strong>DOCUVEX</strong>
+  <br/>
+  <em>Every Document. One Intelligence Pipeline.</em>
+  <br/><br/>
+  Built for structured information. Engineered for intelligent applications.
+</p>

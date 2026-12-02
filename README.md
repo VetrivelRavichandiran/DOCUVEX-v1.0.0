@@ -1,27 +1,43 @@
-<<<<<<< HEAD
 # DOCUVEX — Professional Document Intelligence
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+<div align="center">
+
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)
 ![Node](https://img.shields.io/badge/Node-20%2B-339933.svg)
 ![Tests](https://img.shields.io/badge/tests-25%20passing-brightgreen.svg)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
+![React](https://img.shields.io/badge/React-18-61DAFB.svg)
 
-> Enterprise-grade document-to-Markdown conversion for LLM pipelines and text analysis.
+**Enterprise-grade document-to-Markdown conversion for LLM pipelines and text analysis.**
 
-DOCUVEX is a full-stack document intelligence platform that extracts text, tables, headings, lists, and metadata from PDFs, Word documents, PowerPoint slides, Excel spreadsheets, images, HTML pages, and more — outputting clean, structure-preserving Markdown ready for LLM ingestion or human consumption.
+[Features](#-features) • [Quick Start](#-quick-start) • [API](#-api) • [Contributing](CONTRIBUTING.md) • [License](LICENSE)
 
-## Why DOCUVEX?
+</div>
 
-- **High-fidelity conversion** — preserves document structure (headings, tables, lists, links, metadata)
-- **12+ format converters** — PDF, DOCX, PPTX, XLSX, CSV, JSON, XML, HTML, images, ZIP, plain text, YouTube transcripts
-- **Async job queue** — non-blocking conversion of large files with progress tracking
-- **Production REST API** — FastAPI backend with OpenAPI docs, CORS, and health checks
-- **Premium web UI** — React + TypeScript + Tailwind with drag-and-drop upload and live results
-- **Security-first** — private host blocking, configurable upload limits, sandboxed conversion
-- **Extensible architecture** — register custom converters and plugins with a clean plugin API
-- **LLM-ready output** — optimized Markdown for downstream AI/ML pipelines
+---
 
-## Architecture
+## 📖 What is DOCUVEX?
+
+DOCUVEX is a full-stack document intelligence platform that extracts text, tables,
+headings, lists, and metadata from **PDFs, Word documents, PowerPoint slides, Excel
+spreadsheets, images, HTML pages, YouTube videos**, and more — outputting clean,
+**structure-preserving Markdown** ready for LLM ingestion or human consumption.
+
+## ✨ Features
+
+| Feature | Description |
+|---------|-------------|
+| 🎯 **High-Fidelity Conversion** | Preserves document structure — headings, tables, lists, links, metadata |
+| 📚 **12+ Format Converters** | PDF, DOCX, PPTX, XLSX, CSV, JSON, XML, HTML, images, ZIP, plain text, YouTube |
+| ⚡ **Async Job Queue** | Non-blocking conversion of large files with progress tracking |
+| 🚀 **Production REST API** | FastAPI backend with OpenAPI docs, CORS, and health checks |
+| 🎨 **Premium Web UI** | React + TypeScript + Tailwind with drag-and-drop upload and live results |
+| 🔒 **Security-First** | SSRF protection, configurable upload limits, sandboxed conversion |
+| 🔌 **Extensible Architecture** | Register custom converters and plugins with a clean plugin API |
+| 🤖 **LLM-Ready Output** | Optimized Markdown for downstream AI/ML pipelines |
+
+## 🏗️ Architecture
 
 ```
 DOCUVEX/
@@ -40,9 +56,9 @@ DOCUVEX/
 | Web | React 18, TypeScript, Vite, Tailwind | Drag-and-drop UI, live results, history |
 | Queue | Threaded worker pool | Non-blocking conversion of large files |
 
-## Quick Start
+## 🚀 Quick Start
 
-### Option 1: Docker (recommended)
+### Option 1: Docker (Recommended)
 
 ```bash
 docker compose up -d
@@ -50,7 +66,7 @@ docker compose up -d
 # Web UI: http://localhost:8000 (served by API)
 ```
 
-### Option 2: Local development
+### Option 2: Local Development
 
 ```bash
 # Install core engine
@@ -66,11 +82,26 @@ cd docuvex-web && npm install && npm run dev
 cd docuvex-api && uvicorn docuvex_api:app --reload
 ```
 
-Open http://localhost:3000 for the web UI (dev proxy) or http://127.0.0.1:8000 for the API.
+Open **http://localhost:3000** for the web UI or **http://127.0.0.1:8000** for the API.
 
-## Usage
+## 📚 Supported Formats
 
-### Python SDK
+| Format | Extension | Metadata Extracted |
+|--------|-----------|-------------------|
+| PDF | `.pdf` | pages, tables, author |
+| Word | `.docx` | headings, lists, tables |
+| PowerPoint | `.pptx` | slides, notes |
+| Excel | `.xlsx` | sheets, rows, columns |
+| CSV | `.csv` | rows, columns |
+| JSON | `.json` | keys, structure |
+| XML | `.xml` | root, elements |
+| HTML | `.html` | links, images |
+| Images | `.jpg`, `.png` | EXIF, optional caption |
+| ZIP | `.zip` | entries |
+| YouTube | URL | transcript, duration |
+| Text | `.txt`, `.md` | charset |
+
+## 🔌 Python SDK
 
 ```python
 from docuvex_core import Docuvex, StreamInfo
@@ -87,16 +118,9 @@ result = engine.convert_url("https://example.com/article")
 
 # Convert YouTube transcript
 result = engine.convert_url("https://www.youtube.com/watch?v=...")
-
-# Convert raw stream
-import io
-result = engine.convert_stream(
-    io.BytesIO(b"# Hello"),
-    stream_info=StreamInfo(extension=".md")
-)
 ```
 
-### REST API
+## 🌐 REST API
 
 ```bash
 # Convert text synchronously
@@ -115,48 +139,9 @@ curl http://localhost:8000/convert/jobs/{job_id}
 curl http://localhost:8000/convert/output/{job_id} -o output.md
 ```
 
-Full API docs: http://localhost:8000/docs
+Full API docs: **http://localhost:8000/docs**
 
-### Web UI
-
-1. Open http://localhost:8000 (or http://localhost:3000 in dev)
-2. Drag a file, paste a URL, or enter text
-3. View the Markdown output with metadata, copy, or download
-
-## Supported Formats
-
-| Format | Extension | Converter | Metadata |
-|--------|-----------|-----------|----------|
-| PDF | `.pdf` | PdfConverter | pages, tables, author |
-| Word | `.docx` | DocxConverter | headings, lists, tables |
-| PowerPoint | `.pptx` | PptxConverter | slides, notes |
-| Excel | `.xlsx` | XlsxConverter | sheets, rows, columns |
-| CSV | `.csv` | CsvConverter | rows, columns |
-| JSON | `.json` | JsonConverter | keys, structure |
-| XML | `.xml` | XmlConverter | root, elements |
-| HTML | `.html` | HtmlConverter | links, images |
-| Images | `.jpg`, `.png` | ImageConverter | EXIF, optional caption |
-| ZIP | `.zip` | ZipConverter | entries |
-| YouTube | URL | YouTubeConverter | transcript, duration |
-| Text | `.txt`, `.md` | PlainTextConverter | charset |
-
-## Configuration
-
-Set environment variables (see `.env.example`):
-
-| Variable | Default | Description |
-|----------|---------|-------------|
-| `DOCUVEX_HOST` | `0.0.0.0` | Bind address |
-| `DOCUVEX_PORT` | `8000` | Port |
-| `DOCUVEX_UPLOAD_DIR` | `./uploads` | Upload storage |
-| `DOCUVEX_OUTPUT_DIR` | `./outputs` | Output storage |
-| `DOCUVEX_MAX_UPLOAD_MB` | `50` | Max upload size |
-| `DOCUVEX_ALLOW_REMOTE` | `true` | Allow URL conversion |
-| `DOCUVEX_ENABLE_LLM_CAPTION` | `false` | Enable image captioning |
-| `DOCUVEX_LLM_MODEL` | — | LLM model for captions |
-| `DOCUVEX_MAX_CONCURRENT_JOBS` | `4` | Worker pool size |
-
-## Testing
+## 🧪 Testing
 
 ```bash
 # Run all tests
@@ -169,41 +154,38 @@ pytest tests/core/
 pytest tests/api/
 ```
 
-## Extending
+## 🔧 Configuration
 
-Register a custom converter:
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `DOCUVEX_HOST` | `0.0.0.0` | Bind address |
+| `DOCUVEX_PORT` | `8000` | Port |
+| `DOCUVEX_UPLOAD_DIR` | `./uploads` | Upload storage |
+| `DOCUVEX_OUTPUT_DIR` | `./outputs` | Output storage |
+| `DOCUVEX_MAX_UPLOAD_MB` | `50` | Max upload size |
+| `DOCUVEX_ALLOW_REMOTE` | `true` | Allow URL conversion |
+| `DOCUVEX_MAX_CONCURRENT_JOBS` | `4` | Worker pool size |
 
-```python
-from docuvex_core import Docuvex, DocumentConverter, ConversionResult, StreamInfo
+See [.env.example](.env.example) for the full configuration template.
 
-class MyConverter(DocumentConverter):
-    @property
-    def name(self) -> str:
-        return "MyConverter"
+## 🤝 Contributing
 
-    def accepts(self, file_stream, stream_info: StreamInfo) -> bool:
-        return stream_info.extension == ".myext"
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
-    def convert(self, file_stream, stream_info: StreamInfo, **options) -> ConversionResult:
-        return ConversionResult(markdown="...", title=stream_info.filename)
+## 🔒 Security
 
-engine = Docuvex()
-engine.register(MyConverter(), priority=0.0, formats=(".myext",))
-```
+See [SECURITY.md](SECURITY.md) for our security policy and how to report vulnerabilities.
 
-## Security
+## 📄 License
 
-- Private/loopback hosts are blocked for remote fetching (SSRF protection)
-- Configurable upload size limits prevent DoS
-- Conversion runs with the privileges of the server process — run in a sandbox for untrusted input
-- No authentication by default — add your own in front of the API for public deployment
+This project is licensed under the [MIT License](LICENSE).
 
-## License
+---
 
-MIT — see [LICENSE](LICENSE).
+<div align="center">
 
-DOCUVEX is an original, independently developed document intelligence platform.
-=======
-# DOCUVEX-v1.0.0
-Turn any document into LLM-ready Markdown — with fidelity. DOCUVEX extracts text, tables, headings, lists &amp; metadata from 12+ formats and outputs clean Markdown, powered by a FastAPI backend and a premium React UI.
->>>>>>> 57c0920a48ad06ae97a462a48100d2c30d7893b7
+**Made with ❤️ by VetrivelRavichandiran**
+
+⭐ Star this repo if you find DOCUVEX useful!
+
+</div>

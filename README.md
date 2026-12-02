@@ -1,22 +1,35 @@
-# \<p align="center">⚡ DOCUVEX\</p>
+# <p align="center">⚡ DOCUVEX</p>
 
-\<h3 align="center">   THE NEXT GENERATION OF DOCUMENT INTELLIGENCE \</h3>
+<h3 align="center">THE NEXT GENERATION OF DOCUMENT INTELLIGENCE</h3>
 
-\<p align="center">   \<strong>Transform Any Document Into Structured, AI-Ready Intelligence.\</strong> \</p>
+<p align="center">
+  <strong>Transform Any Document Into Structured, AI-Ready Intelligence.</strong>
+</p>
 
-\<p align="center">   From raw documents to structured knowledge — one powerful intelligence pipeline. \</p>
+<p align="center">
+  From raw documents to structured knowledge — one powerful intelligence pipeline.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PLATFORM-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge](https://img.shields.io/badge/PLATFORM-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/AI-READY-8B5CF6?style=for-the-badge](https://img.shields.io/badge/AI-READY-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/ARCHITECTURE-EXTENSIBLE-0891B2?style=for-the-badge](https://img.shields.io/badge/ARCHITECTURE-EXTENSIBLE-0891B2?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PLATFORM-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-READY-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ARCHITECTURE-EXTENSIBLE-0891B2?style=for-the-badge" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square](https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>12+ FORMATS\</strong> \&nbsp; ◆ \&nbsp;
-&#x20; \<strong>ASYNC PROCESSING\</strong> \&nbsp; ◆ \&nbsp;
-&#x20; \<strong>LLM-READY OUTPUT\</strong>
-\</p>
+<p align="center">
+  <strong>12+ FORMATS</strong> &nbsp; ◆ &nbsp;
+  <strong>ASYNC PROCESSING</strong> &nbsp; ◆ &nbsp;
+  <strong>LLM-READY OUTPUT</strong>
+</p>
 
 ---
 
@@ -28,21 +41,23 @@ Traditional document conversion often produces fragmented text, broken tables, i
 
 From research papers and business reports to spreadsheets, presentations, images, and online content, DOCUVEX provides a centralized pipeline for converting unstructured information into content that both humans and AI systems can understand.
 
-**One platform. Multiple formats. Structured intelligence.**
+<p align="center">
+  <strong>ONE PLATFORM. MULTIPLE FORMATS. STRUCTURED INTELLIGENCE.</strong>
+</p>
 
 ---
 
 ## ✨ Core Capabilities
 
 | Capability | Description |
-|---|---|
-| 🎯 Structure Preservation | Retains headings, paragraphs, tables, lists, links, and metadata |
+|:---|:---|
+| 🎯 High-Fidelity Conversion | Preserves headings, paragraphs, tables, lists, links, and metadata |
 | 📚 Multi-Format Intelligence | Supports 12+ document and content formats |
 | ⚡ Asynchronous Processing | Non-blocking conversion with job progress tracking |
 | 🤖 LLM-Ready Output | Generates structured Markdown for AI ingestion |
 | 🔌 Extensible Architecture | Supports custom converters through a plugin interface |
 | 🔒 Security-First Processing | SSRF protection, upload restrictions, and sandboxed conversion |
-| 🚀 REST API | FastAPI-powered endpoints with OpenAPI documentation |
+| 🚀 Production REST API | FastAPI-powered endpoints with OpenAPI documentation |
 | 🎨 Modern Web Interface | React, TypeScript, and Tailwind-powered user experience |
 
 ---
@@ -53,21 +68,21 @@ DOCUVEX follows a unified processing pipeline that transforms different input so
 
 ```mermaid
 flowchart TD
-    A["📂 Document Input"] --> B["🔍 Format Detection"]
-    B --> C["⚙️ Converter Selection"]
-    C --> D["📄 Content Extraction"]
-    D --> E["🧩 Structure Preservation"]
-    E --> F["📝 Markdown Generation"]
-    F --> G["🤖 LLM-Ready Output"]
+    A["📂 DOCUMENT INPUT"] --> B["🔍 FORMAT DETECTION"]
+    B --> C["⚙️ CONVERTER SELECTION"]
+    C --> D["📄 CONTENT EXTRACTION"]
+    D --> E["🧩 STRUCTURE PRESERVATION"]
+    E --> F["📝 MARKDOWN GENERATION"]
+    F --> G["🤖 LLM-READY OUTPUT"]
 
-    H["📊 PDF / DOCX / PPTX"] --> A
-    I["📈 XLSX / CSV / JSON"] --> A
-    J["🌐 HTML / XML / ZIP"] --> A
-    K["🖼️ Images / YouTube / Text"] --> A
+    H["PDF / DOCX / PPTX"] --> A
+    I["XLSX / CSV / JSON"] --> A
+    J["HTML / XML / ZIP"] --> A
+    K["IMAGES / YOUTUBE / TEXT"] --> A
 
     style A fill:#312e81,color:#fff
-    style G fill:#065f46,color:#fff
     style E fill:#4338ca,color:#fff
+    style G fill:#065f46,color:#fff
 ```
 
 ### Processing Lifecycle
@@ -86,7 +101,7 @@ flowchart TD
 DOCUVEX provides a unified interface for processing a broad range of document and content formats.
 
 | Category | Supported Formats |
-|---|---|
+|:---|:---|
 | 📕 Documents | PDF, DOCX, TXT |
 | 📊 Presentations | PPTX |
 | 📈 Spreadsheets | XLSX, CSV |
@@ -106,6 +121,7 @@ DOCUVEX combines a modern frontend, an API-driven backend, and an extensible con
 
 ```mermaid
 flowchart TB
+
     subgraph CLIENT["PRESENTATION LAYER"]
         UI["React + TypeScript"]
         UX["Drag & Drop Interface"]
@@ -125,6 +141,7 @@ flowchart TB
         ROUTER["Format Router"]
         PLUGINS["Converter Plugins"]
         NORMAL["Content Normalization"]
+
         QUEUE --> ROUTER
         ROUTER --> PLUGINS
         PLUGINS --> NORMAL
@@ -134,6 +151,7 @@ flowchart TB
         MD["Structured Markdown"]
         AI["LLM / AI Pipelines"]
         HUMAN["Human-Readable Content"]
+
         MD --> AI
         MD --> HUMAN
     end
@@ -151,7 +169,7 @@ flowchart TB
 ### Technology Stack
 
 | Layer | Technology | Responsibility |
-|---|---|---|
+|:---|:---|:---|
 | Frontend | React | Interactive user interface |
 | Language | TypeScript | Type-safe frontend development |
 | Styling | Tailwind CSS | Responsive visual design |
@@ -199,7 +217,9 @@ sequenceDiagram
 
 DOCUVEX is built around an important requirement of modern AI systems:
 
-**AI applications need structured information, not fragmented document text.**
+<p align="center">
+  <strong>AI APPLICATIONS NEED STRUCTURED INFORMATION, NOT FRAGMENTED DOCUMENT TEXT.</strong>
+</p>
 
 Its Markdown-based output makes extracted content suitable for integration into workflows such as:
 
@@ -215,11 +235,11 @@ Its Markdown-based output makes extracted content suitable for integration into 
 
 ```mermaid
 flowchart LR
-    A["📁 Raw Documents"] --> B["⚡ DOCUVEX"]
-    B --> C["📝 Clean Markdown"]
-    C --> D["🧠 Embedding Models"]
-    D --> E["🗄️ Vector Database"]
-    E --> F["🤖 RAG Applications"]
+    A["📁 RAW DOCUMENTS"] --> B["⚡ DOCUVEX"]
+    B --> C["📝 CLEAN MARKDOWN"]
+    C --> D["🧠 EMBEDDING MODELS"]
+    D --> E["🗄️ VECTOR DATABASE"]
+    E --> F["🤖 RAG APPLICATIONS"]
 
     style B fill:#4338ca,color:#fff
     style F fill:#065f46,color:#fff
@@ -251,15 +271,15 @@ Its modular converter architecture allows developers to extend document processi
 
 ```mermaid
 flowchart TD
-    A["DOCUVEX Core"] --> B["Converter Registry"]
+    A["DOCUVEX CORE"] --> B["CONVERTER REGISTRY"]
 
-    B --> C["PDF Converter"]
-    B --> D["Office Converter"]
-    B --> E["Spreadsheet Converter"]
-    B --> F["Web Converter"]
-    B --> G["Custom Converter"]
+    B --> C["PDF CONVERTER"]
+    B --> D["OFFICE CONVERTER"]
+    B --> E["SPREADSHEET CONVERTER"]
+    B --> F["WEB CONVERTER"]
+    B --> G["CUSTOM CONVERTER"]
 
-    C --> H["Unified Markdown Output"]
+    C --> H["UNIFIED MARKDOWN OUTPUT"]
     D --> H
     E --> H
     F --> H
@@ -290,14 +310,14 @@ Key interface capabilities include:
 
 ## 🛠️ Installation & Setup
 
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone <YOUR_REPOSITORY_URL>
 cd DOCUVEX
 ```
 
-### Backend Setup
+### 2. Backend Setup
 
 ```bash
 cd backend
@@ -305,14 +325,14 @@ cd backend
 python -m venv venv
 ```
 
-Activate the environment:
-
 **Windows**
+
 ```bash
 venv\Scripts\activate
 ```
 
 **Linux / macOS**
+
 ```bash
 source venv/bin/activate
 ```
@@ -329,7 +349,9 @@ Start the backend using your project's FastAPI entry point:
 uvicorn main:app --reload
 ```
 
-### Frontend Setup
+### 3. Frontend Setup
+
+Open a new terminal:
 
 ```bash
 cd frontend
@@ -349,7 +371,7 @@ DOCUVEX exposes REST API capabilities through its FastAPI backend.
 When the backend is running, access:
 
 | Resource | Endpoint |
-|---|---|
+|:---|:---|
 | Interactive API Documentation | `/docs` |
 | Alternative API Documentation | `/redoc` |
 | OpenAPI Schema | `/openapi.json` |
@@ -362,7 +384,7 @@ When the backend is running, access:
 DOCUVEX can serve as a foundation for a variety of intelligent information-processing systems.
 
 | Domain | Application |
-|---|---|
+|:---|:---|
 | 🏢 Enterprise | Internal document intelligence |
 | 🎓 Education | Research paper extraction |
 | ⚖️ Legal | Document content processing |
@@ -379,7 +401,10 @@ The long-term vision of DOCUVEX is to become a unified document intelligence inf
 
 By combining multi-format extraction, structure preservation, asynchronous processing, and extensible conversion architecture, DOCUVEX aims to simplify how applications consume and understand information.
 
-**Documents are everywhere. Intelligence should be accessible everywhere.**
+<p align="center">
+  <h3 align="center">DOCUMENTS ARE EVERYWHERE.</h3>
+  <h3 align="center">INTELLIGENCE SHOULD BE ACCESSIBLE EVERYWHERE.</h3>
+</p>
 
 ---
 
@@ -402,9 +427,15 @@ Contributions, ideas, and technical feedback are welcome.
 ---
 
 <p align="center">
-  <strong>DOCUVEX</strong>
-  <br/>
-  <em>Every Document. One Intelligence Pipeline.</em>
-  <br/><br/>
+  <img src="https://img.shields.io/badge/POWERED%20BY-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge" />
+</p>
+
+<h2 align="center">⚡ DOCUVEX</h2>
+
+<p align="center">
+  <strong>EVERY DOCUMENT. ONE INTELLIGENCE PIPELINE.</strong>
+</p>
+
+<p align="center">
   Built for structured information. Engineered for intelligent applications.
 </p>

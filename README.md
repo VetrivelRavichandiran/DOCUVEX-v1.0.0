@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DOCUVEX — Professional Document Intelligence
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -202,3 +203,7 @@ engine.register(MyConverter(), priority=0.0, formats=(".myext",))
 MIT — see [LICENSE](LICENSE).
 
 DOCUVEX is an original, independently developed document intelligence platform.
+=======
+# DOCUVEX-v1.0.0
+Turn any document into LLM-ready Markdown — with fidelity. DOCUVEX extracts text, tables, headings, lists &amp; metadata from 12+ formats and outputs clean Markdown, powered by a FastAPI backend and a premium React UI.
+>>>>>>> 57c0920a48ad06ae97a462a48100d2c30d7893b7

@@ -1,26 +1,22 @@
-# ⚡ DOCUVEX
-### Professional Document Intelligence & Structured Content Extraction
+# \<p align="center">⚡ DOCUVEX\</p>
 
-<p align="center">
-  <strong>Transform Any Document Into Structured, LLM-Ready Intelligence.</strong>
-</p>
+\<h3 align="center">   THE NEXT GENERATION OF DOCUMENT INTELLIGENCE \</h3>
 
-<p align="center">
-  A powerful, extensible document processing platform engineered to extract, normalize, and preserve information across multiple file formats — delivering clean, structure-aware Markdown for modern AI systems and intelligent workflows.
-</p>
+\<p align="center">   \<strong>Transform Any Document Into Structured, AI-Ready Intelligence.\</strong> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Document%20Intelligence-6366F1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-</p>
+\<p align="center">   From raw documents to structured knowledge — one powerful intelligence pipeline. \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Processing-Asynchronous-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Architecture-Extensible-0EA5E9?style=flat-square" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/PLATFORM-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge](https://img.shields.io/badge/PLATFORM-DOCUMENT%20INTELLIGENCE-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/AI-READY-8B5CF6?style=for-the-badge](https://img.shields.io/badge/AI-READY-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/ARCHITECTURE-EXTENSIBLE-0891B2?style=for-the-badge](https://img.shields.io/badge/ARCHITECTURE-EXTENSIBLE-0891B2?style=for-the-badge)" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square](https://img.shields.io/badge/Output-Structured%20Markdown-111827?style=flat-square)" /> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<strong>12+ FORMATS\</strong> \&nbsp; ◆ \&nbsp;
+&#x20; \<strong>ASYNC PROCESSING\</strong> \&nbsp; ◆ \&nbsp;
+&#x20; \<strong>LLM-READY OUTPUT\</strong>
+\</p>
 
 ---
 
